@@ -4,8 +4,7 @@
   overflow-y: auto; max-height: 100vh;
   &-leftsidebar,
   &-menu {display: flex; flex-direction: column;}
-  &-leftsidebar {width: 280px; position: sticky; top: 0; bottom: 0;}
-  &-logo {display: inline-block; margin-bottom: 2.375rem; font-size: 0;}
+  &-leftsidebar {width: 280px; padding-top: 70px; position: sticky; top: 0; bottom: 0;}
   &-menu {flex: 1; padding-right: 24px; margin-left: -#{$base-side-gap};}
   &-item {display: block; min-height: 56px; padding: 14px 32px; line-height: 25px;
     color: $label; border-radius: 0 12px 12px 0; white-space: nowrap;

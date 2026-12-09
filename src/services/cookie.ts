@@ -1,7 +1,7 @@
 import { configuration } from '@configurations';
 import { destroyCookie, parseCookies, setCookie } from 'nookies';
 
-export const defaultCookieOptions = { path: '/' };
+const defaultCookieOptions = { path: '/' };
 
 type Key = keyof typeof configuration.cookies.keys;
 type Data = Partial<Record<Key, string>>;

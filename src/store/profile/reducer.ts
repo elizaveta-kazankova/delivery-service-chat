@@ -8,14 +8,6 @@ const initialState = new ProfileState();
 
 const reducer = createReducer(initialState, (handleAction) => [
   handleAction(ProfileActions.resetState, () => initialState),
-  handleAction(ProfileActions.refresh, (state) => ({
-    ...state,
-    isRefreshing: true
-  })),
-  handleAction([ProfileActions.refreshSuccess, ProfileActions.refreshFailure], (state) => ({
-    ...state,
-    isRefreshing: false
-  })),
   handleAction(ProfileActions.upsertState, (state, { payload }) => ({
     ...state,
     profile: {

@@ -1,9 +1,4 @@
 {
-  "TEXT_COMPANY": "Company",
-  "TEXT_SUPPLIES": "Supplies",
-  "TEXT_ORDERS": "Orders",
   "TEXT_CHAT": "Chat",
-  "TEXT_COURIERS": "Couriers",
-  "TEXT_SETTINGS": "Settings",
   "TEXT_LOGOUT": "Log out"
 }

@@ -1,1 +1,1 @@
-export type ConversationRelation = 'last_message' | 'customer';
+export type ConversationRelation = 'customer';

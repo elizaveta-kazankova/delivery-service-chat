@@ -10,8 +10,8 @@ function* refresh(): SagaIterator {
 
     yield* put(ProfileActions.refreshSuccess());
     yield* put(ProfileActions.upsertState({ profile: response }));
-  } catch (error) {
-    yield* put(ProfileActions.refreshFailure());
+  } catch {
+    // Profile refresh is best-effort: the header stays empty until the next successful refresh.
   }
 }
 

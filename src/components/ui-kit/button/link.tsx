@@ -3,7 +3,7 @@ import classNames from 'classnames/bind';
 import { AnchorHTMLAttributes, forwardRef, Ref } from 'react';
 import Link from 'next/link';
 
-export type ButtonLinkVariant = 'primary' | 'label' | 'placeholder' | 'custom';
+export type ButtonLinkVariant = 'primary' | 'custom';
 
 const classesContext = classNames.bind(styles);
 

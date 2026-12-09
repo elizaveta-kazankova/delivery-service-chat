@@ -4,16 +4,12 @@ import Link from 'next/link';
 import Icon, { IconVariant } from '../../ui-kit/icon/icon';
 import { useTranslation } from 'next-i18next';
 import { useRouter } from 'next/router';
-import { useDispatch, useSelector } from 'react-redux';
+import { useSelector } from 'react-redux';
 import Logout from '@components/ui-kit/logout/logout';
-import { ProfileActions, ProfileSelectors } from '@store/profile';
+import { ProfileSelectors } from '@store/profile';
 import { useEffect } from 'react';
-import { AuthActions, AuthSelectors } from '@store/auth';
+import { AuthSelectors } from '@store/auth';
 import Image from 'next/image';
-import { mockProfile } from '../../../mocks/chat';
-
-/* TEMPORARY: mock auth switch for screenshotting account pages without logging in. Safe to remove. */
-const USE_MOCK_AUTH = true;
 
 const classesContext = classNames.bind(styles);
 
@@ -26,7 +22,6 @@ export default function AccountLayout(props: { children: JSX.Element }): JSX.Ele
   const isAuthenticated = useSelector(AuthSelectors.isAuthenticated);
   const profile = useSelector(ProfileSelectors.profile);
   const router = useRouter();
-  const dispatch = useDispatch();
 
   function isActiveRoute(path: string): boolean {
     return path === '/' ? router.pathname === path : router.pathname.includes(path);
@@ -37,13 +32,6 @@ export default function AccountLayout(props: { children: JSX.Element }): JSX.Ele
   const pageTitle = menuItems.find((item) => isActiveRoute(item.path))?.title;
 
   useEffect(() => {
-    if (USE_MOCK_AUTH) {
-      dispatch(AuthActions.setIsAuthenticated({ value: true }));
-      dispatch(ProfileActions.upsertState({ profile: mockProfile }));
-
-      return;
-    }
-
     if (!isAuthenticated) {
       router.push('/log-in');
     }
@@ -54,9 +42,6 @@ export default function AccountLayout(props: { children: JSX.Element }): JSX.Ele
       id='mainScrollableDiv'
       className={classesContext('app', 'account')}>
       <aside className={styles['account-leftsidebar']}>
-        <Link href='/'>
-          <a className={classesContext('logo', 'logo-small', 'account-logo')}>.</a>
-        </Link>
         <div className={styles['account-menu']}>
           {menuItems.map((item, index) => (
             <Link
@@ -94,7 +79,7 @@ export default function AccountLayout(props: { children: JSX.Element }): JSX.Ele
             <div className={styles['account-company']}>
               {profile.company?.name}
               <div className={`thumbnail ${styles['account-company-thumb']}`}>
-                {profile.company.photo && (
+                {profile.company?.photo && (
                   <Image
                     src={profile.company.photo.link}
                     layout='fill'

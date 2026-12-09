@@ -23,7 +23,7 @@ export default function MessagesList(): JSX.Element {
   }
 
   function renderItem(message: Message, index: number): JSX.Element {
-    const isOwn = message.sender.companyID === profile.companyID;
+    const isOwn = message.sender.companyID === profile?.companyID;
 
     const nextMessage = items[index + 1];
     const hasSenderRole =

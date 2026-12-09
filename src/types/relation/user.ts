@@ -1,1 +1,1 @@
-export type UserRelation = 'company.photo' | 'payment_account';
+export type UserRelation = 'company.photo';

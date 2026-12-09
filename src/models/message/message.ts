@@ -8,9 +8,6 @@ export class Message extends BaseEntity {
   @Expose({ groups: [DTOGroup.MAIN] })
   public type: MessageType;
 
-  @Expose({ name: 'is_read', groups: [DTOGroup.MAIN] })
-  public isRead: boolean;
-
   @Expose({ name: 'conversation_id', groups: [DTOGroup.MAIN, DTOGroup.CREATE] })
   public conversationID: number;
 
@@ -21,12 +18,9 @@ export class Message extends BaseEntity {
   @Expose({ groups: [DTOGroup.MAIN] })
   public sender: User;
 
-  @Expose({ name: 'sender_id', groups: [DTOGroup.MAIN] })
-  public senderID: number;
-
   @Type(() => Order)
   @Expose({ groups: [DTOGroup.MAIN] })
-  public order: any;
+  public order: Order;
 
   constructor(model: Partial<Message> = {}) {
     super(model);

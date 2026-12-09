@@ -4,14 +4,8 @@ import { HTMLProps } from '@types';
 
 const classesContext = classNames.bind(styles);
 
-export default function Box({
-  isInner,
-  className,
-  ...restProps
-}: {
-  isInner?: boolean;
-} & HTMLProps<HTMLDivElement>): JSX.Element {
+export default function Box({ className, ...restProps }: HTMLProps<HTMLDivElement>): JSX.Element {
   return <div
     {...restProps}
-    className={classesContext('box', { 'box-inner': isInner }, className)} />;
+    className={classesContext('box', className)} />;
 }

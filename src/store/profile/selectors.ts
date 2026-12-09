@@ -16,9 +16,4 @@ export class ProfileSelectors {
       { groups: [DTOGroup.MAIN], strategy: 'excludeAll' }
     )
   );
-
-  public static isRefreshing = createSelector(
-    selectFeature,
-    (state) => state.isRefreshing
-  );
 }

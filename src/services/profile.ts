@@ -1,16 +1,15 @@
 import { apiClient } from './api';
 import { instanceToPlain, plainToInstance } from 'class-transformer';
-import { User } from '@models';
+import { GetProfileRequest, User } from '@models';
 import { isUndefined, omitBy } from 'lodash';
 import { DTOGroup } from '@enums';
-import { GetProfileRequest } from '@models';
 
 export class ProfileService {
   public static async get(): Promise<User> {
     const params = omitBy(
       instanceToPlain<GetProfileRequest>(
         new GetProfileRequest({
-          relations: ['company.photo', 'payment_account']
+          relations: ['company.photo']
         })
       ),
       isUndefined

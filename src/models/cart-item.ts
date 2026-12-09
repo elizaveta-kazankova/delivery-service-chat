@@ -3,9 +3,6 @@ import { BaseEntity } from './base-entity';
 import { Product } from './product';
 
 export class CartItem extends BaseEntity {
-  @Expose({ name: 'product_id' })
-  public productID: number;
-
   @Type(() => Product)
   @Expose()
   public product: Product;

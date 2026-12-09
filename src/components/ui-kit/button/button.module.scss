@@ -6,14 +6,9 @@
   &-primary {background: $primary;
     &:active {background: $primary-active;}
   }
-  &-block {width: 100%; padding-left: 1rem; padding-right: 1rem;}
-  &-small {min-height: 42px; padding: 10px 24px; font-weight: 500;}
-  &-middle {min-height: 52px;}
   &:disabled {background: $inactive; color: $label; pointer-events: none;}
   &:focus {outline: none;}
   &-link {display: inline-block; font-size: $small;
     &-primary {color: $primary;}
-    &-label {color: $label;}
-    &-placeholder {color: $placeholder;}
   }
 }

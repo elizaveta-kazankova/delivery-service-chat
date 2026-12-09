@@ -61,7 +61,7 @@ export default function MessagesPage(): JSX.Element {
 
 export function getStaticPaths(): GetStaticPathsResult {
   return {
-    paths: ['/chat/[id]'],
+    paths: [],
     fallback: 'blocking'
   };
 }
