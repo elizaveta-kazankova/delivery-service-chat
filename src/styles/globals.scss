@@ -1,0 +1,69 @@
+@import 'fonts';
+@import 'vars';
+@import 'node_modules/react-toastify/dist/ReactToastify.css';
+
+html,
+body {padding: 0; margin: 0; background: $bg; font: 500 16px/1.3125 $font;
+  color: $title-active;
+}
+html.nprogress-busy {position: relative;
+  &::before {content: ''; position: absolute; width: 100%; height: 100%;
+    background: rgba(#fff, 0.6); z-index: 999;
+  }
+}
+
+a {color: inherit; text-decoration: none; cursor: pointer;}
+
+input, textarea {caret-color: $primary; margin: 0;}
+
+* {box-sizing: border-box;}
+
+.app {min-height: 100vh; flex: 1; display: flex;}
+
+/* text */
+h1, h2, p {margin: 0 0 1em 0; padding: 0; font-weight: 500;}
+h1 {margin-bottom: 2.25rem; font-size: $title; line-height: 34px;}
+h2 {font-size: $sub-title; line-height: 32px;}
+
+/* logo */
+.logo {width: 215px; height: 50px; background: url(/images/logo.svg) center no-repeat;
+  background-size: contain;
+  &-small {width: 143px; height: 32px;}
+}
+
+/* actions */
+.actions {display: flex; justify-content: space-between; align-items: baseline;
+  &-link {font-size: $small; color: $primary;}
+}
+
+/* grid */
+.row {display: flex; flex-basis: 0; flex-wrap: wrap; margin: 0 -12px;}
+.col {flex: 1 0 0; padding: 0 12px; box-sizing: border-box;
+  &-33 {min-width: 33.33%; flex-basis: 33.33%;}
+  &-66 {min-width: 66.66%; flex-basis: 66.66%;}
+}
+
+/* icon */
+.icon {display: inline-block; vertical-align: top; background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* react-toastify overrides */
+.Toastify {
+  --toastify-color-info: #56A3FD;
+  --toastify-color-success: #03B19A;
+  --toastify-color-error: #FD5656;
+
+  --toastify-toast-min-height: 52px;
+  --toastify-font-family: $font;
+
+  &__toast {border-radius: 16px; box-shadow: none; padding-left: 12px;
+    padding-right: 12px;
+    &-container {bottom: 1.25rem; right: 2.25rem; padding: 0;}
+    &-body {padding: 8px 12px; overflow-wrap: anywhere;}
+    &-icon {width: 24px; transform: scale(0.835); margin-inline-end: 12px;}
+  }
+}
+
+/* thumbnail */
+.thumbnail {position: relative; overflow: hidden;}

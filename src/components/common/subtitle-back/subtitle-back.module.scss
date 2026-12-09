@@ -1,0 +1,5 @@
+@import '/src/styles/vars';
+
+.subtitleback {line-height: $icon-size; padding-bottom: 8px; margin-bottom: 1.5rem;
+  &-icon {margin-right: 8px;}
+}

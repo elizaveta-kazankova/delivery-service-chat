@@ -1,0 +1,48 @@
+@import '/src/styles/vars';
+
+.form {
+  &-wrapper {padding: 0; margin: 0; border: none;}
+  &-group {position: relative; margin-bottom: 1.5rem;}
+  &-label,
+  &-counter {display: inline-block;}
+  &-label {margin-bottom: 1rem;}
+  &-counter {margin-left: 8px; font-size: $tiny; color: $placeholder;
+    vertical-align: middle;
+  }
+  &-control {width: 100%; padding: 16px 22px 15px; border-radius: 16px;
+    min-height: 56px; background: $bg; color: $label; text-overflow: ellipsis;
+    font: inherit; border: $form-field-border-width solid transparent; outline: none;
+    &::placeholder {color: $placeholder;}
+    &::-webkit-outer-spin-button,
+    &::-webkit-inner-spin-button,
+    &[type=number] {-webkit-appearance: none; -moz-appearance: textfield; margin: 0;}
+    &-iconic {
+      &-right {padding-right: 66px;}
+    }
+    &-error {border-color: $red; background: $pink;
+      &::placeholder {color: $red;}
+    }
+  }
+  &-error {margin-top: 0.5rem; font-size: $tiny; color: $red;}
+  &-textarea {
+    .form-label {margin-bottom: 0.75rem;}
+    .form-control {display: block; padding: 24px; resize: none;
+      &::-webkit-resizer {display: none; pointer-events: none;}
+    }
+  }
+  &-select-dropdown {width: 100%;}
+  &-mainerror {padding: 14px 24px; border-radius: 12px; background: $pink;
+    font-size: $small; color: $red; overflow-wrap: anywhere;
+    &:not(.form-mainerror-custom) {margin-bottom: 1.5rem;}
+  }
+  &-radio {display: flex; align-items: center; cursor: pointer;
+    & + & {margin-top: 1rem;}
+    &-icon {display: inline-block; width: 20px; height: 20px; margin-right: 16px;
+      border-radius: 50%; border: 2px solid $inactive; cursor: pointer;
+      transition: border 0.2s;
+    }
+    input {display: none;
+      &:checked ~ .form-radio-icon {border: 6px solid $primary;}
+    }
+  }
+}

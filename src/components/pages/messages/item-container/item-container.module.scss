@@ -1,0 +1,12 @@
+@import '/src/styles/vars';
+
+.container {
+  &-content {display: flex; flex-direction: column; align-items: flex-start;
+    margin-bottom: 1.5rem;
+    &-own {align-items: flex-end;}
+  }
+  &-message {border-radius: 16px; padding: 1rem; margin-bottom: 0.25rem;}
+  &-time {color: $placeholder; padding: 0 0.25rem; font-size: $tiny;}
+  &-sender {color: $placeholder; margin-top: 0.5rem; margin-bottom: 1rem; text-align: center;}
+  &-date {color: $label; margin-bottom: 1rem; text-align: center;}
+}

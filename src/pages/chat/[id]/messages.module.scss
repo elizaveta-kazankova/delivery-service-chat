@@ -1,0 +1,6 @@
+@import '/src/styles/vars';
+
+.messages {
+  &-title {border-bottom: 2px solid $bg; padding-bottom: 2rem;}
+  &-form {margin-left: -$base-side-gap; margin-right: -$base-side-gap; margin-bottom: -$base-side-gap;}
+}

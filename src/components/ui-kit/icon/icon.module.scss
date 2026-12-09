@@ -1,0 +1,114 @@
+@import '/src/styles/vars';
+
+.icon {width: $icon-size; height: $icon-size; background-image: url(/images/icons.svg);
+  background-position: var(--bg-position);
+  &-mask {mask-image: url(/images/icons.svg); mask-position: var(--bg-position);
+    mask-repeat: no-repeat; background: $title-active;
+    &-placeholder {background: $placeholder;}
+    &-label {background: $label;}
+    &-primary {background: $primary;}
+    &-body {background: $body;}
+    &-white {background: #fff;}
+  }
+  &-small {width: $icon-size-small; height: $icon-size-small;}
+  &-tiny {width: $icon-size-tiny; height: $icon-size-tiny;}
+  &-pay {width: 54px; height: 36px;
+    &-mastercard {--bg-position: -211px -914px;}
+    &-amex {--bg-position: -141px -914px;}
+    &-googlepay {--bg-position: -1px -914px;}
+    &-visa {--bg-position: -71px -914px;}
+    &-applepay {--bg-position: -281px -914px;}
+  }
+  &-profile {--bg-position: -420px -0px;}
+  &-search {--bg-position: -142px -2px;}
+  &-more {--bg-position: -840px -133px;
+    &-vert {--bg-position: -980px -133px;}
+  }
+  &-forward {--bg-position: -1120px -395px;}
+  &-back {--bg-position: -980px -395px;}
+  &-up {--bg-position: -700px -395px;}
+  &-down {--bg-position: -840px -395px;}
+  &-plus {--bg-position: -1px -657px;
+    &-small {--bg-position: -1px -788px;}
+  }
+  &-minus {--bg-position: -141px -657px;
+    &-small {--bg-position: -141px -788px;}
+  }
+  &-bookmark {--bg-position: -560px -133px;}
+  &-notification {--bg-position: -560px -0px;}
+  &-star {--bg-position: -420px -133px;
+    &-tiny {--bg-position: -699px -788px;}
+  }
+  &-home {--bg-position: -0px -1px;}
+  &-slertinfo {--bg-position: -560px -526px;}
+  &-calandar {--bg-position: -1260px -2px;}
+  &-export {--bg-position: -1538px -657px;}
+  &-view {--bg-position: -1260px -133px;}
+  &-location {--bg-position: -141px -133px; height: 26px;}
+  &-close {--bg-position: -280px -657px;
+    &-small {--bg-position: -280px -788px;}
+  }
+  &-backspace {--bg-position: -1541px -1px;}
+  &-comment {--bg-position: -834px -259px;
+    width: 26px; margin-right: -2px;
+  }
+  &-copy {--bg-position: -1399px -395px;}
+  &-edit {--bg-position: -560px -264px;}
+  &-check {--bg-position: -1px -133px;}
+  &-lock {--bg-position: -280px -133px;}
+  &-delete {--bg-position: -700px -264px;}
+  &-file {--bg-position: -420px -264px;}
+  &-folder {--bg-position: -280px -264px;}
+  &-cart {--bg-position: -980px -0px;}
+  &-bag {--bg-position: -1121px -1px;}
+  &-send {--bg-position: -559px -657px;
+    &-small {--bg-position: -419px -788px;}
+  }
+  &-chartpie {--bg-position: -979px -657px;}
+  &-heart {--bg-position: -280px -1px;
+    &-small {--bg-position: -558px -788px;}
+  }
+  &-settings {--bg-position: -1399px -1px;}
+  &-attach {--bg-position: -1px -395px;}
+  &-microphone {--bg-position: -1px -264px;}
+  &-thumbs-up {--bg-position: -699px -657px;}
+  &-thumbs-up {--bg-position: -839px -681px;}
+  &-mail {--bg-position: -1539px -134px;}
+  &-map {--bg-position: -1259px -657px;}
+  &-menuleft {--bg-position: -420px -395px;}
+  &-menuright {--bg-position: -560px -395px;}
+  &-tag {--bg-position: -141px -264px;}
+  &-card {--bg-position: -700px -133px;}
+  &-image {--bg-position: -1120px -133px;}
+  &-configure {--bg-position: -700px -2px;}
+  &-time {--bg-position: -840px -1px;}
+  &-disabled {--bg-position: -1539px -264px;}
+  &-hide {--bg-position: -1399px -133px;}
+  &-play {--bg-position: -1260px -264px;}
+  &-paste {--bg-position: -1539px -395px;}
+  &-pause {--bg-position: -1120px -264px;}
+  &-forward {--bg-position: -1399px -264px;}
+  &-backward {--bg-position: -980px -264px;}
+  &-atsign {--bg-position: -280px -395px;}
+  &-link {--bg-position: -141px -395px;}
+  &-cut {--bg-position: -1260px -395px;}
+  &-chartbar {--bg-position: -1119px -657px;}
+  &-camera {--bg-position: -280px -527px;}
+  &-chip {--bg-position: -420px -527px;}
+  &-soundplaying {--bg-position: -980px -526px;}
+  &-soundmuted {--bg-position: -1120px -526px;}
+  &-refresh {--bg-position: -419px -657px;}
+  &-loading {--bg-position: -1px -526px;}
+  &-emoji-smile {--bg-position: -141px -526px;}
+  &-resize {--bg-position: -700px -526px;}
+  &-scroll {--bg-position: -840px -526px;}
+  &-wifi {--bg-position: -1399px -657px;}
+  &-call {--bg-position: -1260px -526px;}
+  &-layout {--bg-position: -1399px -526px;}
+  &-printer {--bg-position: -1539px -526px;}
+  &-package {--bg-position: -979px -786px;}
+  &-info {--bg-position: -1120px -786px;}
+  &-logout {--bg-position: -1260px -786px;}
+  &-yacht {--bg-position: -1399px -786px;}
+  &-phone {--bg-position: -1538px -786px;}
+}

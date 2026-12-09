@@ -1,0 +1,12 @@
+@import '/src/styles/vars';
+
+.item {background: $white; border: 2px solid $bg; color: $body; max-width: 400px;
+  &-header {margin-bottom: 1.5rem; display: flex; align-items: center;
+    justify-content: space-between;
+  }
+  &-title {font-size: $middle;}
+  &-section {margin-bottom: 1.5rem;}
+  &-subtitle {margin-bottom: 0.25rem;}
+  &-data {color: $label; font-size: $small;}
+  &-footer {display: flex; align-items: center; justify-content: space-between;}
+}

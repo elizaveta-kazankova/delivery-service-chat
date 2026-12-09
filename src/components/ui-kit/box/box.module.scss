@@ -1,0 +1,5 @@
+@import '/src/styles/vars';
+
+.box {padding: $base-side-gap; border-radius: 24px; background: #fff;
+  &-inner {border-radius: 16px; border: 2px solid $bg;}
+}

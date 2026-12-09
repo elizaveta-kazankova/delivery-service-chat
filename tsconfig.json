@@ -1,0 +1,55 @@
+{
+  "compilerOptions": {
+    "experimentalDecorators": true,
+    "target": "es2015",
+    "lib": ["dom", "dom.iterable", "esnext"],
+    "allowJs": true,
+    "skipLibCheck": true,
+    "strict": true,
+    "forceConsistentCasingInFileNames": true,
+    "noEmit": true,
+    "esModuleInterop": true,
+    "module": "esnext",
+    "moduleResolution": "node",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "jsx": "preserve",
+    "incremental": true,
+    "strictPropertyInitialization": false,
+    "baseUrl": "./",
+    "paths": {
+      "@components/*": [
+        "src/components/*"
+      ],
+      "@configurations": [
+        "src/configurations/index"
+      ],
+      "@enums": [
+        "src/enums/index"
+      ],
+      "@forms": [
+        "src/forms/index"
+      ],
+      "@hooks": [
+        "src/hooks/index"
+      ],
+      "@models": [
+        "src/models/index"
+      ],
+      "@services": [
+        "src/services/index"
+      ],
+      "@store/*": [
+        "src/store/*"
+      ],
+      "@types": [
+        "src/types/index"
+      ],
+      "@utils": [
+        "src/utils/index"
+      ]
+    }
+  },
+  "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx"],
+  "exclude": ["node_modules"]
+}
