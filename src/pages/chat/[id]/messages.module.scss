@@ -1,6 +1,8 @@
 @import '/src/styles/vars';
 
 .messages {
+  &-page {height: 100vh; overflow-y: auto; padding: $base-side-gap;}
+  &-container {max-width: 960px; margin: 0 auto;}
   &-title {border-bottom: 2px solid $bg; padding-bottom: 2rem;}
   &-form {margin-left: -$base-side-gap; margin-right: -$base-side-gap; margin-bottom: -$base-side-gap;}
 }

@@ -1,5 +1,4 @@
 import Head from 'next/head';
-import AccountLayout from '@components/layout/account/account';
 import { GetStaticPathsResult, GetStaticPropsContext } from 'next';
 import { serverSideTranslations } from 'next-i18next/serverSideTranslations';
 import { i18n } from 'next-i18next.config';
@@ -40,8 +39,10 @@ export default function MessagesPage(): JSX.Element {
           name='keywords'
           content='' />
       </Head>
-      <AccountLayout>
-        <main>
+      <main
+        id='mainScrollableDiv'
+        className={styles['messages-page']}>
+        <div className={styles['messages-container']}>
           <Box>
             <SubtitleBack
               onClick={() => router.back()}
@@ -53,8 +54,8 @@ export default function MessagesPage(): JSX.Element {
               <MessagesItemForm />
             </div>
           </Box>
-        </main>
-      </AccountLayout>
+        </div>
+      </main>
     </>
   );
 }
@@ -79,7 +80,6 @@ export const getStaticProps = storeWrapper.getStaticProps(
     return {
       props: {
         ...(await serverSideTranslations(locale ?? i18n.defaultLocale, [
-          'components:layout:account',
           'components:pages:messages:order-item',
           'components:pages:messages:item-container'
         ]))

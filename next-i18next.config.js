@@ -2,7 +2,6 @@ const path = require('path');
 
 const resources = {
   en: {
-    'components:layout:account': require('./public/i18n/en/components/layout/account.json'),
     'components:pages:messages:order-item': require('./public/i18n/en/components/pages/messages/order-item.json'),
     'components:pages:messages:item-container': require('./public/i18n/en/components/pages/messages/item-container.json'),
     'pages:messages': require('./public/i18n/en/pages/messages.json')

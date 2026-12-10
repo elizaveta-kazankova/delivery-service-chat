@@ -3,8 +3,8 @@ import styles from './icon.module.scss';
 
 const classesContext = classNames.bind(styles);
 
-export type IconVariant = 'back' | 'comment' | 'logout' | 'send' | 'info' | 'check' | 'close';
-type IconMask = 'label' | 'primary' | 'white';
+export type IconVariant = 'back' | 'send' | 'info' | 'check' | 'close';
+type IconMask = 'white';
 
 export default function Icon(props: {
   variant: IconVariant;

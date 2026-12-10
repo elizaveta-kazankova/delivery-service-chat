@@ -4,17 +4,11 @@
   background-position: var(--bg-position);
   &-mask {mask-image: url(/images/icons.svg); mask-position: var(--bg-position);
     mask-repeat: no-repeat; background: $title-active;
-    &-label {background: $label;}
-    &-primary {background: $primary;}
     &-white {background: #fff;}
   }
   &-back {--bg-position: -980px -395px;}
-  &-comment {--bg-position: -834px -259px;
-    width: 26px; margin-right: -2px;
-  }
   &-check {--bg-position: -1px -133px;}
   &-close {--bg-position: -280px -657px;}
   &-send {--bg-position: -559px -657px;}
   &-info {--bg-position: -1120px -786px;}
-  &-logout {--bg-position: -1260px -786px;}
 }
